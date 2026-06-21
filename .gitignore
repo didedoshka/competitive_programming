@@ -1,0 +1,5 @@
+.*
+!.gitignore
+!/.brd.lua
+build*
+compile_commands.json

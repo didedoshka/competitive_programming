@@ -1,0 +1,17 @@
+cmake_minimum_required(VERSION 3.21)
+project(competetive_programming CXX)
+
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+set(CMAKE_CXX_FLAGS_DEBUG "-g -Wall -Wextra -fsanitize=address,undefined")
+set(CMAKE_CXX_FLAGS_RELWITHDEBINFO "-O0 -g")
+set(CMAKE_CXX_FLAGS_RELEASE "-O3 -DNDEBUG")
+add_definitions(-DDDD)
+
+set(CONTEST_NAME keldysh_2026)
+add_executable(a ${CONTEST_NAME}/a.cpp)
+add_executable(b ${CONTEST_NAME}/b.cpp)
+add_executable(c ${CONTEST_NAME}/c.cpp)
+add_executable(d ${CONTEST_NAME}/d.cpp)
+add_executable(e ${CONTEST_NAME}/e.cpp)
+add_executable(f ${CONTEST_NAME}/f.cpp)
